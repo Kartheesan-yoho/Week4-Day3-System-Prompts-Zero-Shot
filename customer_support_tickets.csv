@@ -1,0 +1,11 @@
+ticket,category,priority
+I cannot log in to my account even after resetting my password.,Account,High
+I was charged twice for the same order.,Billing,High
+The mobile application crashes whenever I open it.,Technical,Medium
+"My order has not arrived, and it is already 5 days late.",Shipping,Medium
+The product I received is damaged.,Product,High
+I want to update my registered email address.,Account,Low
+"My payment failed, but money was deducted from my bank account.",Billing,Critical
+The website displays an error when I try to download my invoice.,Technical,Medium
+I received the wrong product instead of the one I ordered.,Product,High
+Please tell me how long standard delivery usually takes.,Shipping,Low

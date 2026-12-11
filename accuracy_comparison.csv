@@ -1,0 +1,4 @@
+Prompt Version,Category Correct,Category Accuracy (%),Priority Correct,Priority Accuracy (%),Combined Correct,Combined Accuracy (%)
+V1 - Full Prompt,9,90.0,5,50.0,4,40.0
+V2 - Without Output Format,8,80.0,6,60.0,5,50.0
+V3 - Without Constraints,8,80.0,7,70.0,6,60.0

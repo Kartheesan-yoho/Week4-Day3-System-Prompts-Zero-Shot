@@ -1,0 +1,11 @@
+ticket,category,priority,V1 Category,V1 Priority,V2 Category,V2 Priority,V3 Category,V3 Priority
+I cannot log in to my account even after resetting my password.,Account,High,Account,Medium,Account,Medium,Account,High
+I was charged twice for the same order.,Billing,High,Billing,Critical,Billing,Critical,Billing,Critical
+The mobile application crashes whenever I open it.,Technical,Medium,Technical,High,Technical,Medium,Technical,High
+"My order has not arrived, and it is already 5 days late.",Shipping,Medium,Shipping,Medium,Shipping,Medium,Shipping,Medium
+The product I received is damaged.,Product,High,Product,Medium,Product,Medium,Product,High
+I want to update my registered email address.,Account,Low,Account,Low,Account,Low,Account,Low
+"My payment failed, but money was deducted from my bank account.",Billing,Critical,Billing,Critical,Billing,Critical,Billing,Critical
+The website displays an error when I try to download my invoice.,Technical,Medium,Billing,Medium,Billing,Medium,Billing,Medium
+I received the wrong product instead of the one I ordered.,Product,High,Product,Medium,Shipping,Medium,Shipping,Medium
+Please tell me how long standard delivery usually takes.,Shipping,Low,Shipping,Low,Shipping,Low,Shipping,Low
